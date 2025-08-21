@@ -16,8 +16,8 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from pypro3 import views
+from pypro3 import views as py
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('',views.car)
+    path('car/',py.car),
 ]

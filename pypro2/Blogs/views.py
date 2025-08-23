@@ -3,4 +3,4 @@ from django.shortcuts import render
 
 # Create your views here.
 def blogs(request):
-    return HttpResponse('<h1>Welcom to Blogs Page!</h1>') 
+    return render(request,'blogs.html' ) 

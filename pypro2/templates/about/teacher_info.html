@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/teacher.css' %}">
+    <title>Teachers</title>
+</head>
+<body>
+    <h1>{{teachers}}</h1>
+    {% if teachers %}
+    <table>
+       <tr>
+        <th>Teacher ID</th>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Bio</th>
+       
+       </tr> 
+
+    {% for teacher in teachers %}
+         <tr>
+          <td>{{ teacher.tid }}</td>
+          <td>{{ teacher.name }}</td>
+          <td>{{ teacher.subject }}</td>
+          <td>{{ teacher.bio }}</td>
+         </tr> 
+     {% endfor %}
+    </table>
+
+    {% else %}
+    <h2>Empty DB</h2>
+    {% endif %}
+
+    
+</body>
+</html>      

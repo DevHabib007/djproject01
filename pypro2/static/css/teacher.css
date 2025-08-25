@@ -1,0 +1,13 @@
+th{
+    text-align: left;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border: blue 1px solid;
+    
+
+}
+td{
+    padding: 10px;
+    text-align: left;
+    border: blue 1px solid;
+}
